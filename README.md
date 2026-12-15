@@ -1,20 +1,21 @@
 
-<h1 align="center">Hi 👋, I'm Your Name</h1>
+<h1 align="center">Hi 👋, I'm S D Parthasarathi</h1>
+
 <h3 align="center">Aspiring Data Engineer | Python Developer | AI Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Building+Data+Engineering+Projects;Exploring+AI+%26+Cloud+Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+Data+%26+AI+Projects;Exploring+Data+Engineering;Learning+by+Building+Projects" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🌱 Currently learning Data Engineering
-- 💻 Interested in Python, SQL and AI
-- 🚀 Building real-world projects
-- 📊 Interested in Data Analytics and Big Data
-- 🎯 Working towards becoming a Data Engineer
+- 🔭 Working on Python, SQL and AI projects
+- 🌱 Learning Data Engineering
+- 🤖 Interested in AI, Machine Learning and Automation
+- 📊 Exploring Data Analytics and Big Data Technologies
+- 🚀 Believe in learning by building real-world projects
 
 ---
 
@@ -22,73 +23,67 @@
 
 ### 🤖 AI & Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pytorch" />
 </p>
 
-### 📊 Data Engineering & Analytics
+### 📊 Data & Analytics
 
-<p>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
 </p>
 
 ### ☁️ Cloud & DevOps
 
-<p>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,linux,git,github" />
 </p>
 
 ### 💻 Languages & Tools
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,vscode" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🌾 Sugarcane Disease Detection using Deep Learning
-- 📊 Netflix Data Exploratory Analysis
-- ❤️ Heart Disease Prediction
-- 🛒 Plant E-Commerce Website
+| Project | Description |
+|---|---|
+| [Sugarcane Disease Detection](https://github.com/sdparthasarathi15-commits/sugarcane-pathology-detection) | Deep learning based disease classification |
+| [AI Learning Mentor](https://github.com/sdparthasarathi15-commits/ai-learning-mentor) | AI-powered learning assistant |
+| [AI SQL](https://github.com/sdparthasarathi15-commits/AI_SQL) | AI and SQL project |
+| [AI SQL Bot](https://github.com/sdparthasarathi15-commits/AI_SQL_BOT) | SQL automation project |
+| [AI Cyber](https://github.com/sdparthasarathi15-commits/ai-cyber) | AI and cybersecurity project |
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sdparthasarathi15-commits&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sdparthasarathi15-commits&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdparthasarathi15-commits&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/sdparthasarathi15-commits">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
-</p>
+<h3 align="center">💡 Learn • Build • Innovate</h3>
+<p align="center">Thanks for visiting my profile! ⭐</p>
